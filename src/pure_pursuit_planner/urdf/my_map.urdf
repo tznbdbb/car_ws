@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<robot name="static_map">
+  <link name="map_link">
+    <visual>
+      <geometry>
+        <!-- 指定你的 STL 文件路径 -->
+        <mesh filename="/home/lulusiya/car_ws/src/pure_pursuit_planner/meshes/map2.stl" />
+      </geometry>
+      <material name="gray">
+        <color rgba="0.8 0.8 0.8 1.0"/>
+      </material>
+    </visual>
+  </link>
+</robot>
